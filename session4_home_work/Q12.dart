@@ -15,4 +15,5 @@ void main() {
   }
   phoneNumbers['Hassan'] = '0954472458';
   print(phoneNumbers['Hassan'].length);
+  print(phoneNumbers['Hassan']);
 }
