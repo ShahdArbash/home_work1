@@ -9,10 +9,10 @@ void main() {
     'ossima': '0958872450',
     'Hassan': null
   };
-  String phone = phoneNumbers['Hassan'];
-  if (phone == null) {
+  
+  if (phoneNumbers['Hassan'] == null) {
     print('the phonr number is null');
   }
-  phone = '0954472458';
-  print(phone.length);
+  phoneNumbers['Hassan'] = '0954472458';
+  print(phoneNumbers['Hassan'].length);
 }
